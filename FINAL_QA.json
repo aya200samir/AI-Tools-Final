@@ -1,0 +1,15 @@
+{
+  "unwanted_phrases": {
+    "سكريبت شرح صوتي": false,
+    "بالعامية المصرية": false,
+    "Master Audio Script": false,
+    "Audio Script": false,
+    "نبدأ النهارده بسؤال شكله بسيط": false,
+    "لنبدأ النهارده بسؤال شكله بسيط": false,
+    "هي قصة Lecture 6": false,
+    "قصة Lecture 6": false
+  },
+  "all_unwanted_phrases_absent": true,
+  "long_dot_separator_absent": true,
+  "javascript_valid": true
+}
